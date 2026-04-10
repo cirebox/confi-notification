@@ -1,5 +1,4 @@
-# ✅ Checklist de Implementação do Desafio
-
+# ✅ Checklist de Implementação
 ## 📋 Requisitos Obrigatórios (7/7) - 100%
 
 ### 1. Operações (4/4)
@@ -118,7 +117,7 @@
 
 ---
 
-## 🌟 Diferenciais (5/5) - 100%
+## 🌟 Adicionais (5/5) - 100%
 
 ### ✅ 1. Usar Meteor.js
 
